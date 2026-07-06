@@ -56,3 +56,18 @@ flutter run -d windows
 | **Show Schedule** | Memaksa jendela antarmuka untuk tampil. |
 | **Mute Notifications** | Mengaktifkan mode *silent* (jadwal tetap berjalan, tapi notifikasi desktop dimatikan). |
 | **Exit** | Menutup aplikasi secara total. |
+
+## 📸 Tangkapan Layar (Screenshots)
+
+Berikut adalah beberapa tangkapan layar dari aplikasi **Window Adzan**:
+
+### 1. Antarmuka Utama (Main UI)
+Jendela melayang (*frameless floating window*) yang menampilkan hitung mundur adzan berikutnya, informasi tanggal Hijriah & Masehi, status koordinat GPS/Kota, serta tabel jadwal salat lengkap.
+
+![Antarmuka Utama](assets/image-app.png)
+
+### 2. Notifikasi Desktop (Windows Toast Notification)
+Pemberitahuan bawaan Windows yang akan muncul secara *real-time* di pojok kanan bawah desktop ketika waktu salat tiba.
+
+![Notifikasi Desktop](assets/image_notif.JPG)
+
